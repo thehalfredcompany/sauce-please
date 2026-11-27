@@ -1,0 +1,9 @@
+# Synonyms and common mistakes for search.py. Case and accents do not matter;
+# a form can be several words ("quillfeather").
+#   a|b|c                 synonyms: a question with one form searches all three.
+#   right <- wrong|wrong  dictation or spelling mistakes: a wrong form also searches the right
+#                         one; the right form never searches the wrong ones (otherwise a common
+#                         name would drown the good results).
+price|prices|pricing|rate|rates
+invoice|invoices|bill|billing
+Mossgate <- Moss gate|Mosgate

@@ -1,0 +1,8 @@
+# Real questions as an agent types them <TAB> expected path parts (|)
+how much did we receive	company/money.md
+day rate	company/pricing.md|price-list.md
+bakery quote	clients/quillfeather-bakery.md
+Moss gate contact	clients/mossgate-dental.md
+steps before going live	tools/deploy-checklist.md
+who owes us	company/money.md
+monthly care plan price	company/pricing.md|clients/mossgate-dental.md

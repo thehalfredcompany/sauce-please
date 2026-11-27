@@ -1,0 +1,5 @@
+__pycache__/
+*.db
+*.lock
+log.tsv
+examples/knowledge/INDEX.md
