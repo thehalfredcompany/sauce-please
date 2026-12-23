@@ -3,3 +3,12 @@ __pycache__/
 *.lock
 log.tsv
 examples/knowledge/INDEX.md
+
+# OS junk and local secrets: never committed
+.DS_Store
+.env
+.env.*
+!.env.example
+!.env.exemple
+*.key
+*.pem
